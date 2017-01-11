@@ -1,7 +1,7 @@
 
 ## For all speakers
 1. register at TEDxShenzhen.github.io
-2. provide
+2. provide  
 - topic name
 - quick intro
 - your name and short bio
