@@ -1,11 +1,14 @@
 
 ## For all speakers
+
 1. register at TEDxShenzhen.github.io
 2. provide  
+
 - topic name
 - quick intro
 - your name and short bio
 - photo
+
 3. practice before
 4. let others know about coming TEDxShenzhen
 5. get involved as organizers
