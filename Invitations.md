@@ -15,11 +15,3 @@ Of course, it would be nice to hear or see you there. Though at this stage just 
 We are looking for a person who was attending the official TED event to join organizers.
 We are looking for famous people, striking ideas, messages to the world.
 
-Best regards,
-Paul Verest
-+86 158 89583889
-WeChat paul.v
-Skype pverest
-http://SZJUG.github.io/
-http://TEDxShenzhen.github.io
-
