@@ -1,0 +1,3 @@
+- ask in WeChat group to suggest TED videos
+- contact speakers for those suggested video
+- Cinema as venue , Theater as venue
