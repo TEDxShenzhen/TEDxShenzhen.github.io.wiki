@@ -15,3 +15,5 @@
 6. drink beer with organizers every month
 
 ## For organizers
+
+Suggest 1-2 best presenter from your community and 1-2 you the most worth attention prerecorded official TED talks.
