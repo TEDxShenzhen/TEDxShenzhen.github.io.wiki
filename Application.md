@@ -25,3 +25,7 @@ I am not that much publishing on social networks.
 
 http://tedx-apply.ted.com/licenses/44173/edit
 
+# TEDxShenzhenLive
+
+http://tedx-apply.ted.com/licenses/46244/edit
+
